@@ -10,13 +10,13 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: ./Overlay_App_Done-main/OverlayLab-complete
+        working-directory: ./OverlayLab_Updated_4/Overlay_App_Done_Public-main/Overlay_App_Done-main/OverlayLab-complete
 
     steps:
       - uses: actions/checkout@v4
 
       - name: Set up JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           java-version: '17'
           distribution: 'temurin'
@@ -31,4 +31,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: OverlayLab-debug-apk
-          path: Overlay_App_Done-main/OverlayLab-complete/app/build/outputs/apk/debug/*.apk
+          path: OverlayLab_Updated_4/Overlay_App_Done_Public-main/Overlay_App_Done-main/OverlayLab-complete/app/build/outputs/apk/debug/*.apk
