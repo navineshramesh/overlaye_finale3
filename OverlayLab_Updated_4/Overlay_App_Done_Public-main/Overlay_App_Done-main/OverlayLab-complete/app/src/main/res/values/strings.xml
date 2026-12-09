@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Overlay Lab</string>
+    <string name="accessibility_label">OverlayLab Auto Trigger</string>
+    <string name="accessibility_description">Watches for taps on a button you choose (matched by its text) to show your overlay image, and hides it when you tap another control, press Back or leave the app. Everything is checked on this device only; nothing is stored or sent anywhere.</string>
+</resources>
